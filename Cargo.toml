@@ -1,0 +1,9 @@
+[package]
+name = "lemez-terkep"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Fast parallel disk usage tree for the terminal"
+
+[dependencies]
+rayon = "1.12"
